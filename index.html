@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Temático O Senhor dos Anéis</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="senhor_dos_aneis.png" alt="" class="img_barra"></a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Página Inicial</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Cardápio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Lançamentos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Promoções</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Localização</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">App</a>
+              </li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+
+    <main>
+      <section class="py-5">
+        <div class="container">
+          <div>
+            <h3 class="amarelo">Restaurante Temático</h3>
+            <img src="senhor_dos_aneis.png" alt="" class="img_principal img-fluid" alt="Responsive image">
+          </div>
+          <div class="row align-items-center g-4">
+            <div class="col-12">
+              <h2 class="amarelo">Peça sua refeição com o nome de seu personagem favorito!</h2>
+              <p>Confira os lanches, acompanhamentos, sobremesas e ofertas disponíveis no Restaurante Temático O Senhor
+                dos Anéis!</p>
+              <div class="gap-2">
+                <a href="#cardápio" class="btn">Ver cardápio*</a>
+                <a href="#promoções" class="btn">Ver ofertas*</a>
+              </div>
+            </div>
+          </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <h2 class="m-4 amarelo">Destaques do dia</h2>
+          <div class="row g-4">
+
+            <div class="col-12 md:col-4 card">
+              <div class="card-body">
+                <h3 class="card-title h3 amarelo">Sanduíches</h3>
+                <div>
+                  <h3 class="h3">Sauron</h3>
+                  <img src="hamburger1.avif" alt="Hamburger Sauron" class="img-fluid">
+                  <p class="card-text">Tão quente quanto Mordor, a Terra de Sauron.</p>
+                  <h4 class="amarelo">R$29,99</h4>
+                </div>
+                <div>
+                  <h3 class="h3">Anéis de Cebola</h3>
+                  <img src="hamburger2.webp" alt="Hamburger Anéis de Cebola" class="img-fluid">
+                  <p class="card-text">Tome para si os anéis mais gostosos da Terra-Média!</p>
+                  <h4 class="amarelo">R$24,99</h4>
+                </div>
+                <div>
+                  <h3 class="h3">Frodo</h3>
+                  <img src="hamburger3.jpg" alt="Hamburger Frodo" class="img-fluid">
+                  <p class="card-text">Proporcional ao tamanho de um Hobbit.</p>
+                  <h4 class="amarelo">R$19,99</h4>
+                </div>
+              </div>
+              <div class="card-footer">
+                <a href="#cardapio" class="btn">Veja mais*</a>
+              </div>
+            </div>
+
+            <div class="col-12 md:col-4 card">
+              <div class="card-body">
+                <h3 class="card-title h3 amarelo">Acompanhamentos e Bebidas</h3>
+                <div>
+                  <h3 class="h3">Milkshake de Galadriel</h3>
+                  <img src="milkshake.jpg" alt="Milshake" class="img-fluid">
+                  <p class="card-text">Ilumine seu dia.</p>
+                  <h4 class="amarelo">R$19,99</h4>
+                </div>
+                <div>
+                  <h3 class="h3">Batatas de Gondor</h3>
+                  <img src="batatas.jpg" alt="Batatas fritas" class="img-fluid">
+                  <p class="card-text">Irresistíveis.</p>
+                  <h4 class="amarelo">R$9,99</h4>
+                </div>
+                <div>
+                  <h3 class="h3">Refrigerante de Rohan</h3>
+                  <img src="refrigerante.avif" alt="Refrigerante" class="img-fluid">
+                  <p class="card-text">Não pode faltar após uma refeição, né?</p>
+                  <h4 class="amarelo">R$9,99</h4>
+                </div>
+              </div>
+              <div class="card-footer">
+                <a href="#cardapio" class="btn">Veja mais*</a>
+              </div>
+            </div>
+
+            <div class="col-12 md:col-4 card">
+              <div class="card-body">
+                <h3 class="card-title h3 amarelo">Sobremesas do Gandalf</h3>
+                <div>
+                  <h3 class="h3">Sundae</h3>
+                  <img src="sundae.jpg" alt="Sundae" class="img-fluid">
+                  <h4 class="amarelo">R$9,99</h4>
+                </div>
+                <div>
+                  <h3 class="h3">Sorvete</h3>
+                  <img src="sorvete.jpg" alt="Sorvete" class="img-fluid">
+                  <h4 class="amarelo">R$9,99</h4>
+                </div>
+                <div>
+                  <h3 class="h3">Brownie</h3>
+                  <img src="brownie.webp" alt="Brownie" class="img-fluid">
+                  <h4 class="amarelo">R$9,99</h4>
+                </div>
+              </div>
+              <div class="card-footer">
+                <a href="#cardapio" class="btn">Veja mais*</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 md:col-6">
+              <div class="p-4">
+                <h2 class="amarelo">Baixe o aplicativo</h2>
+                <p>Encontre cupons, faça pedidos e acompanhe novidades pelo app.</p>
+                <a href="#" class="btn">Conhecer o app*</a>
+              </div>
+            </div>
+            <div class="col-12 md:col-6">
+              <div class="p-4">
+                <h2 class="amarelo">Localização e funcionamento</h2>
+                <p>Veja horários de funcionamento e onde fica.</p>
+                <a href="https://www.google.com.br/maps/place/Av.+Sen.+Salgado+Filho,+2980+-+Candel%C3%A1ria,+Natal+-+RN,+59066-800/@-5.8372619,-35.2127771,17.6z/data=!4m6!3m5!1s0x7b2ff811c6f4677:0xcd3c7942210ab9e3!8m2!3d-5.8373339!4d-35.2118173!16s%2Fg%2F11j7vy1zsj?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D"
+                  class="btn">Ver no Maps</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-5 container">
+      <div class="row g-4">
+        <div class="col-12 md:col-6">
+          <p>*Apenas decorativos, não funcionam.</p>
+        </div>
+        <div class="col-12 md:col-6">
+          <h4>Integrantes do grupo:</h4>
+          <ul>
+            <li>Gabriel Ribeiro Mendes</li>
+            <li>Enzo Manoel do Nascimento Ferreira</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+</body>
+
+</html>
